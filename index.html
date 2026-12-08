@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PT. British Ocean Shipping</title>
+<meta name="description" content="Angkutan laut, supplier BBM, dan pengadaan material industri di seluruh perairan Indonesia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#10294a;--navy2:#1b3b66;--red:#b3282d;--sand:#f4f1ec;--ink:#1c2430;--mute:#5b6676;--line:#dcd8d0;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:17px/1.65 "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--white)}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.1;color:var(--navy)}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.stripes{height:18px;background:repeating-linear-gradient(var(--navy) 0 6px,var(--white) 6px 12px)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:var(--white)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 21px "Barlow Condensed",sans-serif;letter-spacing:.3px}
+.brand img{width:38px;height:28px;object-fit:cover;border-radius:2px}
+nav a{color:#d8e2f1;text-decoration:none;margin-left:22px;font-size:15px}
+nav a:hover{color:var(--white)}
+.menu{display:none;background:none;border:1px solid #5c7396;color:var(--white);padding:6px 12px;border-radius:4px;font:inherit;cursor:pointer}
+/* hero */
+.hero{position:relative;color:var(--white);background:var(--navy)}
+.hero>img{width:100%;height:min(78vh,620px);object-fit:cover;opacity:.55}
+.hero .txt{position:absolute;inset:0;display:flex;align-items:flex-end;padding-bottom:56px}
+.hero h1{color:var(--white);font-size:clamp(40px,7vw,76px);max-width:14ch}
+.hero p{max-width:52ch;margin:14px 0 24px;font-size:19px;color:#e6edf8}
+.btn{display:inline-block;background:var(--red);color:var(--white);padding:12px 24px;border-radius:3px;text-decoration:none;font-weight:600;border:0;cursor:pointer;font-size:16px;font-family:inherit}
+.btn:hover{background:#951f24}
+.btn.ghost{background:transparent;border:2px solid var(--white);margin-left:10px;padding:10px 22px}
+.btn.ghost:hover{background:rgba(255,255,255,.15)}
+/* facts */
+.facts{background:var(--sand);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-top:26px;padding-bottom:26px}
+.facts b{display:block;color:var(--navy);font-size:19px}
+.facts span{color:var(--mute);font-size:15px}
+/* sections */
+section{padding:72px 0}
+section.alt{background:var(--sand)}
+h2{font-size:clamp(32px,4.5vw,46px);margin-bottom:14px}
+.lead{max-width:64ch;color:var(--mute);margin-bottom:34px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.vm{display:grid;gap:18px;margin-top:22px}
+.vm div{border-left:4px solid var(--red);padding-left:16px}
+.vm h3{font-size:24px;margin-bottom:4px}
+.photo{border-radius:4px;width:100%;aspect-ratio:4/3;object-fit:cover}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc article{background:var(--white);border:1px solid var(--line);border-top:5px solid var(--navy);padding:26px}
+.svc article:nth-child(2){border-top-color:var(--red)}
+.svc h3{font-size:26px;margin-bottom:8px}
+.svc p{color:var(--mute);font-size:16px}
+/* gallery */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.grid figure{cursor:zoom-in;background:var(--white);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.grid img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .3s}
+.grid figure:hover img{transform:scale(1.04)}
+.grid figure{overflow:hidden}
+.grid figcaption{padding:12px 14px;font-size:15px;line-height:1.4}
+.grid figcaption b{display:block;color:var(--navy);font-size:16px}
+.grid figcaption span{color:var(--mute)}
+h3.sub{font-size:28px;margin:44px 0 16px}
+/* partners */
+.partners{display:flex;flex-wrap:wrap;gap:16px}
+.partners div{flex:1 1 220px;border:1px solid var(--line);background:var(--white);padding:22px;text-align:center}
+.partners img{height:46px;margin:0 auto 12px;object-fit:contain}
+.partners b{color:var(--navy);font-size:15px}
+.note{margin-top:22px;max-width:70ch;color:var(--mute)}
+/* commitment */
+.commit{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.commit h3{font-size:24px;margin-bottom:6px}
+.commit p{color:var(--mute);font-size:16px}
+.commit div{border-top:2px solid var(--navy);padding-top:14px}
+/* contact */
+.contact{background:var(--navy);color:#d8e2f1}
+.contact h2{color:var(--white)}
+.contact .two{align-items:start}
+.contact dl{display:grid;grid-template-columns:110px 1fr;gap:12px 14px;font-size:16px}
+.contact dt{color:#9fb3d1}
+.contact a{color:var(--white)}
+form{background:var(--white);color:var(--ink);padding:24px;border-radius:4px;display:grid;gap:12px}
+form h3{font-size:26px}
+label{font-size:14px;font-weight:600;color:var(--navy)}
+input,select,textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid #b9b4aa;border-radius:3px;margin-top:4px}
+body{display:flex;flex-direction:column;min-height:100vh}
+body>*{flex:none}
+body>.contact{flex:1 0 auto}
+footer{background:#0b1d36;color:#8da2c2;font-size:14px;padding:22px 0;text-align:center}
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(5,12,24,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:20px;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{max-height:90vh;max-width:100%;border-radius:3px}
+@media(max-width:800px){
+ .menu{display:block}
+ nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--navy2);padding:10px 20px 16px}
+ nav.on{display:block}
+ nav a{display:block;margin:0;padding:10px 0}
+ .two,.svc,.commit,.facts .wrap{grid-template-columns:1fr}
+ section{padding:52px 0}
+ .btn.ghost{margin:10px 0 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top"><img src="img/0.png" alt="Logo BOS">British Ocean Shipping</a>
+  <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+   <a href="#tentang">Tentang</a><a href="#layanan">Layanan</a><a href="#armada">Armada</a><a href="#material">Material</a><a href="#mitra">Mitra</a><a href="#kontak">Kontak</a>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <img src="img/1.jpg" alt="Kapal kargo curah PT. British Ocean Shipping BOS 1210">
+ <div class="txt"><div class="wrap">
+  <h1>Angkutan laut dan pasokan untuk Nusantara</h1>
+  <p>Pengiriman kargo antar-pulau, BBM, dan material proyek, langsung ke pelabuhan utama, pelabuhan khusus, hingga area terpencil.</p>
+  <a class="btn" href="#kontak">Minta penawaran</a><a class="btn ghost" href="#layanan">Lihat layanan</a>
+ </div></div>
+</div>
+<div class="stripes" aria-hidden="true"></div>
+
+<div class="facts"><div class="wrap">
+ <div><b>Angkutan Laut, BBM, dan Material</b><span>Bidang usaha</span></div>
+ <div><b>Kelapa Gading, Jakarta Utara</b><span>Kantor pusat; cabang di Bitung, Sulawesi Utara</span></div>
+ <div><b>NIB 0212260118992</b><span>Nomor Induk Berusaha</span></div>
+</div></div>
+
+<section id="tentang"><div class="wrap two">
+ <div>
+  <h2>Tentang perusahaan</h2>
+  <p>PT. British Ocean Shipping bergerak di bidang angkutan laut, supplier bahan bakar minyak (BBM), dan pengadaan material industri serta konstruksi. Berdiri sejak 2026, kami mendukung rantai pasok energi, material proyek, dan logistik antar-pulau di Indonesia.</p>
+  <p style="margin-top:12px">Armada kami terdiri dari kapal kargo curah ber-crane, tug &amp; barge, kapal tanker BBM, dan kapal angkut pesisir untuk pertambangan, konstruksi, energi, dan perdagangan.</p>
+  <div class="vm">
+   <div><h3>Visi</h3><p>Menjadi perusahaan pelayaran dan pengadaan nasional yang andal, berdaya saing, dan terpercaya dalam mendukung konektivitas logistik maritim serta pasokan material Nusantara.</p></div>
+   <div><h3>Misi</h3><p>Menyediakan layanan angkutan laut serta pasokan BBM dan material yang aman, tepat waktu, dan mengutamakan kepuasan mitra usaha.</p></div>
+  </div>
+ </div>
+ <img class="photo" src="img/4.jpg" alt="Kapal tanker BBM">
+</div></section>
+
+<section id="layanan" class="alt"><div class="wrap">
+ <h2>Layanan kami</h2>
+ <p class="lead">Tiga layanan utama yang saling terhubung, dari muat di dermaga sampai bongkar di tujuan.</p>
+ <div class="svc">
+  <article><h3>Angkutan Laut</h3><p>Pengiriman kargo curah, kargo umum, dan operasi tug &amp; barge antar-pulau dengan armada berstandar keselamatan maritim. Tersedia juga sistem charter.</p></article>
+  <article><h3>Supplier BBM</h3><p>Pengadaan dan distribusi BBM untuk industri, proyek, dan operasional maritim, dikirim aman dan tepat waktu melalui kapal tanker dan SPOB.</p></article>
+  <article><h3>Material Industri &amp; Proyek</h3><p>Batu pecah (split), abu batu, pasir batu, dan agregat tambang, dikirim langsung ke pelabuhan tujuan atau lokasi proyek.</p></article>
+ </div>
+</div></section>
+
+<section id="armada"><div class="wrap">
+ <h2>Armada</h2>
+ <p class="lead">Klik foto untuk memperbesar.</p>
+ <div class="grid">
+  <figure><img src="img/1.jpg" alt="Kapal kargo curah" loading="lazy"><figcaption><b>Kapal kargo curah</b><span>Kargo curah ber-crane (geared bulk carrier)</span></figcaption></figure>
+  <figure><img src="img/2.jpg" alt="Kapal cargo" loading="lazy"><figcaption><b>Kapal cargo</b><span>Kargo dan kontainer antar-pulau</span></figcaption></figure>
+  <figure><img src="img/3.jpg" alt="Kapal LCT" loading="lazy"><figcaption><b>Kapal LCT</b><span>Alat berat dan material proyek</span></figcaption></figure>
+  <figure><img src="img/15.jpg" alt="Tugboat" loading="lazy"><figcaption><b>Tugboat</b><span>Penundaan tongkang (tug &amp; barge)</span></figcaption></figure>
+  <figure><img src="img/16.jpg" alt="Kapal SPOB" loading="lazy"><figcaption><b>Kapal SPOB</b><span>Distribusi dan suplai BBM</span></figcaption></figure>
+  <figure><img src="img/4.jpg" alt="Kapal tanker" loading="lazy"><figcaption><b>Kapal tanker</b><span>Angkut BBM antar-pelabuhan</span></figcaption></figure>
+  <figure><img src="img/17.jpg" alt="Dek kapal tanker" loading="lazy"><figcaption><b>Dek tanker</b><span>Sistem pipa muat dan bongkar BBM</span></figcaption></figure>
+  <figure><img src="img/18.jpg" alt="Operasional SPOB" loading="lazy"><figcaption><b>Operasional SPOB</b><span>Muat dan suplai BBM di perairan</span></figcaption></figure>
+ </div>
+</div></section>
+
+<section id="material" class="alt"><div class="wrap">
+ <h2>Material dan bongkar muat</h2>
+ <p class="lead">Produksi dan persediaan agregat di area tambang terhubung langsung dengan pemuatan ke tongkang untuk distribusi antar-pulau.</p>
+ <div class="grid">
+  <figure><img src="img/5.jpg" alt="Stone crusher dan quarry" loading="lazy"><figcaption><b>Stone crusher &amp; quarry</b><span>Pemecahan batu dan penumpukan agregat</span></figcaption></figure>
+  <figure><img src="img/6.jpg" alt="Batu pecah" loading="lazy"><figcaption><b>Batu pecah (split)</b><span>Agregat kasar untuk beton, jalan, infrastruktur</span></figcaption></figure>
+  <figure><img src="img/7.jpg" alt="Stockpile abu batu" loading="lazy"><figcaption><b>Stockpile abu batu</b><span>Agregat halus siap kirim ke proyek</span></figcaption></figure>
+  <figure><img src="img/8.jpg" alt="Stok material tambang" loading="lazy"><figcaption><b>Stok material tambang</b><span>Batu dan pasir olahan volume besar</span></figcaption></figure>
+ </div>
+ <h3 class="sub">Pemuatan ke tongkang</h3>
+ <div class="grid">
+  <figure><img src="img/9.jpg" alt="Bongkar muat di tongkang" loading="lazy"><figcaption><b>Bongkar muat di tongkang</b><span>Dump truck dan excavator di atas tongkang</span></figcaption></figure>
+  <figure><img src="img/10.jpg" alt="Ramp dan dermaga muat" loading="lazy"><figcaption><b>Ramp &amp; dermaga muat</b><span>Akses langsung dari dermaga ke dek tongkang</span></figcaption></figure>
+  <figure><img src="img/11.jpg" alt="Pemuatan malam hari" loading="lazy"><figcaption><b>Pemuatan 24 jam</b><span>Material curah ke tongkang di dermaga</span></figcaption></figure>
+ </div>
+</div></section>
+
+<section id="mitra"><div class="wrap">
+ <h2>Jaringan mitra</h2>
+ <p class="lead">Pasokan energi kami didukung kerja sama dengan mitra nasional.</p>
+ <div class="partners">
+  <div><img src="img/12.png" alt="Pertamina"><b>PT. Pertamina (Persero)</b></div>
+  <div><img src="img/13.png" alt="Pertamina Patra Niaga"><b>PT. Pertamina Patra Niaga</b></div>
+  <div><img src="img/14.png" alt="Elnusa Petrofin"><b>PT. Elnusa Petrofin</b></div>
+ </div>
+ <p class="note">Operasional kami melayani pelabuhan utama, pelabuhan khusus, dan area terpencil di seluruh perairan Indonesia, didukung kantor pusat di Jakarta Utara dan kantor cabang di Bitung.</p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+ <h2>Komitmen keselamatan dan kepatuhan</h2>
+ <div class="commit" style="margin-top:28px">
+  <div><h3>Kelaiklautan &amp; mutu</h3><p>Sarana operasional dirawat dan mutu material dikendalikan secara berkala sesuai standar dan regulasi yang berlaku.</p></div>
+  <div><h3>Awak tersertifikasi</h3><p>Seluruh perwira dan awak kapal memiliki sertifikat kompetensi kepelautan resmi dan menjalani prosedur keselamatan kerja laut.</p></div>
+  <div><h3>Ketepatan &amp; transparansi</h3><p>Status pengiriman, muatan, dan pasokan material dilaporkan secara berkala kepada mitra usaha.</p></div>
+ </div>
+</div></section>
+</main>
+
+<section id="kontak" class="contact"><div class="wrap two">
+ <div>
+  <h2>Hubungi kami</h2>
+  <p style="margin-bottom:24px">Ceritakan kebutuhan angkutan, BBM, atau material Anda. Kami balas lewat WhatsApp.</p>
+  <dl>
+   <dt>Kantor pusat</dt><dd>Kirana Tower Building, Perkantoran Gading Kirana, Jl. Gading Kirana Timur Blok A 11/15, Kelapa Gading Barat, Jakarta Utara</dd>
+   <dt>Kantor cabang</dt><dd>Komplek Bumi Permata Hijau, Blok D No. 15, Manembo-nembo, Kota Bitung, Sulawesi Utara</dd>
+   <dt>Pimpinan</dt><dd>Reynaldo Gamis, S.M., S.H.</dd>
+   <dt>WhatsApp</dt><dd><a href="https://wa.me/628114388383" target="_blank" rel="noopener">+62 811 438 8383</a><br><a href="https://wa.me/6281355552443" target="_blank" rel="noopener">+62 813 5555 2443</a></dd>
+   <dt>Email</dt><dd><a href="mailto:britishoceanshipping@yahoo.com">britishoceanshipping@yahoo.com</a></dd>
+  </dl>
+ </div>
+ <form id="form">
+  <h3>Minta penawaran</h3>
+  <div><label for="nama">Nama / perusahaan</label><input id="nama" required></div>
+  <div><label for="layanan">Kebutuhan</label>
+   <select id="layananSel"><option>Angkutan laut</option><option>Supplier BBM</option><option>Material (split, abu batu, pasir)</option><option>Lainnya</option></select></div>
+  <div><label for="pesan">Detail (rute, volume, jadwal)</label><textarea id="pesan" rows="4" required></textarea></div>
+  <button class="btn" type="submit">Kirim lewat WhatsApp</button>
+ </form>
+</div></section>
+
+<footer><div class="wrap">&copy; <span id="yr">2026</span> PT. British Ocean Shipping. NIB 0212260118992.</div></footer>
+
+<div id="lb" role="dialog" aria-label="Foto diperbesar"><img alt=""></div>
+
+<script>
+(function(){
+ var b=document.getElementById('menuBtn'),n=document.getElementById('nav');
+ b.addEventListener('click',function(){var o=n.classList.toggle('on');b.setAttribute('aria-expanded',o)});
+ n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('on');b.setAttribute('aria-expanded',false)}});
+ var lb=document.getElementById('lb'),li=lb.querySelector('img');
+ document.querySelectorAll('.grid figure').forEach(function(f){
+  f.addEventListener('click',function(){var i=f.querySelector('img');li.src=i.src;li.alt=i.alt;lb.classList.add('on')});
+ });
+ lb.addEventListener('click',function(){lb.classList.remove('on')});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
+ document.getElementById('yr').textContent=new Date().getFullYear();
+ document.getElementById('form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var t='Halo PT. British Ocean Shipping,\nNama: '+nama.value+'\nKebutuhan: '+layananSel.value+'\nDetail: '+pesan.value;
+  window.open('https://wa.me/628114388383?text='+encodeURIComponent(t),'_blank');
+ });
+})();
+</script>
+</body>
+</html>
