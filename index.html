@@ -25,7 +25,12 @@ header{position:sticky;top:0;z-index:20;background:var(--navy);color:var(--white
 .brand img{width:38px;height:28px;object-fit:cover;border-radius:2px}
 nav a{color:#d8e2f1;text-decoration:none;margin-left:22px;font-size:15px}
 nav a:hover{color:var(--white)}
-.menu{display:none;background:none;border:1px solid #5c7396;color:var(--white);padding:6px 12px;border-radius:4px;font:inherit;cursor:pointer}
+.menu{display:none;background:none;border:1px solid #5c7396;width:44px;height:40px;border-radius:4px;cursor:pointer;padding:0;position:relative}
+.menu span{position:absolute;left:11px;right:11px;height:2px;background:var(--white);border-radius:2px;transition:transform .2s,opacity .2s}
+.menu span:nth-child(1){top:12px}.menu span:nth-child(2){top:19px}.menu span:nth-child(3){top:26px}
+.menu[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 /* hero */
 .hero{position:relative;color:var(--white);background:var(--navy)}
 .hero>img{width:100%;height:min(78vh,620px);object-fit:cover;opacity:.55}
@@ -99,6 +104,7 @@ footer{background:#0b1d36;color:#8da2c2;font-size:14px;padding:22px 0;text-align
 #lb img{max-height:90vh;max-width:100%;border-radius:3px}
 @media(max-width:800px){
  .menu{display:block}
+ .brand{font-size:18px;white-space:nowrap}
  nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--navy2);padding:10px 20px 16px}
  nav.on{display:block}
  nav a{display:block;margin:0;padding:10px 0}
@@ -113,7 +119,7 @@ footer{background:#0b1d36;color:#8da2c2;font-size:14px;padding:22px 0;text-align
 <header>
  <div class="wrap bar">
   <a class="brand" href="#top"><img src="img/0.png" alt="Logo BOS">British Ocean Shipping</a>
-  <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Buka menu"><span></span><span></span><span></span></button>
   <nav id="nav">
    <a href="#tentang">Tentang</a><a href="#layanan">Layanan</a><a href="#armada">Armada</a><a href="#material">Material</a><a href="#mitra">Mitra</a><a href="#kontak">Kontak</a>
   </nav>
@@ -125,14 +131,14 @@ footer{background:#0b1d36;color:#8da2c2;font-size:14px;padding:22px 0;text-align
  <img src="img/1.jpg" alt="Kapal kargo curah PT. British Ocean Shipping BOS 1210">
  <div class="txt"><div class="wrap">
   <h1>Angkutan laut dan pasokan untuk Nusantara</h1>
-  <p>Pengiriman kargo antar-pulau, BBM, dan material proyek, langsung ke pelabuhan utama, pelabuhan khusus, hingga area terpencil.</p>
+  <p>Pengiriman Cargo antar Pulau, Supplier BBM dan Pengadaan Material Proyek Sistem FOB / CNF, langsung ke pelabuhan utama, pelabuhan khusus, hingga area terpencil.</p>
   <a class="btn" href="#kontak">Minta penawaran</a><a class="btn ghost" href="#layanan">Lihat layanan</a>
  </div></div>
 </div>
 <div class="stripes" aria-hidden="true"></div>
 
 <div class="facts"><div class="wrap">
- <div><b>Angkutan Laut, BBM, dan Material</b><span>Bidang usaha</span></div>
+ <div><b>Angkutan Laut, Supplier BBM, dan Pengadaan Material FOB/CNF</b><span>Bidang usaha</span></div>
  <div><b>Kelapa Gading, Jakarta Utara</b><span>Kantor pusat; cabang di Bitung, Sulawesi Utara</span></div>
  <div><b>NIB 0212260118992</b><span>Nomor Induk Berusaha</span></div>
 </div></div>
@@ -143,7 +149,7 @@ footer{background:#0b1d36;color:#8da2c2;font-size:14px;padding:22px 0;text-align
   <p>PT. British Ocean Shipping bergerak di bidang angkutan laut, supplier bahan bakar minyak (BBM), dan pengadaan material industri serta konstruksi. Berdiri sejak 2026, kami mendukung rantai pasok energi, material proyek, dan logistik antar-pulau di Indonesia.</p>
   <p style="margin-top:12px">Armada kami terdiri dari kapal kargo curah ber-crane, tug &amp; barge, kapal tanker BBM, dan kapal angkut pesisir untuk pertambangan, konstruksi, energi, dan perdagangan.</p>
   <div class="vm">
-   <div><h3>Visi</h3><p>Menjadi perusahaan pelayaran dan pengadaan nasional yang andal, berdaya saing, dan terpercaya dalam mendukung konektivitas logistik maritim serta pasokan material Nusantara.</p></div>
+   <div><h3>Visi</h3><p>Menjadi perusahaan Angkutan Laut dan pengadaan nasional yang andal, berdaya saing, dan terpercaya dalam mendukung konektivitas logistik maritim serta pasokan material Nusantara.</p></div>
    <div><h3>Misi</h3><p>Menyediakan layanan angkutan laut serta pasokan BBM dan material yang aman, tepat waktu, dan mengutamakan kepuasan mitra usaha.</p></div>
   </div>
  </div>
@@ -154,7 +160,7 @@ footer{background:#0b1d36;color:#8da2c2;font-size:14px;padding:22px 0;text-align
  <h2>Layanan kami</h2>
  <p class="lead">Tiga layanan utama yang saling terhubung, dari muat di dermaga sampai bongkar di tujuan.</p>
  <div class="svc">
-  <article><h3>Angkutan Laut</h3><p>Pengiriman kargo curah, kargo umum, dan operasi tug &amp; barge antar-pulau dengan armada berstandar keselamatan maritim. Tersedia juga sistem charter.</p></article>
+  <article><h3>Angkutan Laut</h3><p>Pengiriman kargo curah, kargo umum, LCT dan operasi tug &amp; barge antar-pulau dengan armada berstandar keselamatan maritim. Tersedia juga sistem charter.</p></article>
   <article><h3>Supplier BBM</h3><p>Pengadaan dan distribusi BBM untuk industri, proyek, dan operasional maritim, dikirim aman dan tepat waktu melalui kapal tanker dan SPOB.</p></article>
   <article><h3>Material Industri &amp; Proyek</h3><p>Batu pecah (split), abu batu, pasir batu, dan agregat tambang, dikirim langsung ke pelabuhan tujuan atau lokasi proyek.</p></article>
  </div>
